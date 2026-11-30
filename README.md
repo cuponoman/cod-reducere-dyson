@@ -33,4 +33,4 @@ Datele sunt returnate ca un array simplu de obiecte, fara apeluri de retea nimic
 
 Pachetul este mentenat de echipa Cuponoman, acolo unde apar periodic si cupoane actualizate.
 
-Cuvinte cheie: [voucher Dyson](https://cuponoman.ro/magazin/dyson), [cupon Dyson](https://cuponoman.ro/magazin/dyson), [cod promotional Dyson](https://cuponoman.ro/magazin/dyson), [cod reducere Dyson](https://cuponoman.ro/magazin/dyson) - toate disponibile pe [Cuponoman](https://cuponoman.ro/).
+Mai multe oferte gasesti la [https://cuponoman.ro/magazin/dyson](https://cuponoman.ro/magazin/dyson)...
